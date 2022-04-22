@@ -1,0 +1,1 @@
+Copyright 2020 Team Glampfire Trail Mix | _What’s the Scoop?_ documentation by Team Glampfire Trail Mix is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)
